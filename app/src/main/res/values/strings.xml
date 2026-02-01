@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">GeoMath Quiz</string>
+
+    <!-- Splash Screen -->
+    <string name="tagline">Belajar Matematika Seru! 🎉</string>
+    <string name="description">Ayo belajar tentang Bangun Datar dan Bangun Ruang dengan cara yang menyenangkan!</string>
+    <string name="start_adventure">🚀 Mulai Petualangan!</string>
+
+    <!-- Register -->
+    <string name="register_title">✨ Daftar Yuk! ✨</string>
+    <string name="register_subtitle">Buat akun untuk mulai 🎉</string>
+    <string name="label_username">Akun Anda</string>
+    <string name="hint_username">Username</string>
+    <string name="label_name">Nama Player</string>
+    <string name="hint_name">Namamu</string>
+    <string name="label_age">Usia</string>
+    <string name="hint_age">Umurmu</string>
+    <string name="label_password">Buat Password</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_register">🚀 Daftar Sekarang!</string>
+    <string name="already_have_account">Sudah punya akun? <u>Masuk</u></string>
+
+    <!-- Login -->
+    <string name="login_title">GeoMath Quiz</string>
+    <string name="login_subtitle">Bangun Datar &amp; Bangun Ruang 🎨</string>
+    <string name="btn_login">🚀 Masuk Sekarang!</string>
+    <string name="dont_have_account">Belum punya akun? <u>Daftar</u></string>
+
+    <!-- Main Menu -->
+    <string name="hello_user">Halo, %s! ✨</string>
+    <string name="what_to_learn">Mau belajar apa? 🎯</string>
+    <string name="menu_quiz">Mulai Quiz</string>
+    <string name="menu_quiz_desc">Main sambil belajar!</string>
+    <string name="menu_materi">Materi</string>
+    <string name="menu_materi_desc">Rumus seru!</string>
+    <string name="menu_highscore">Skor Tertinggi</string>
+    <string name="menu_highscore_desc">Lihat juara!</string>
+    <string name="menu_about">Tentang</string>
+    <string name="menu_about_desc">Info &amp; pembuat</string>
+    <string name="logout">Keluar</string>
+
+    <!-- Quiz Category -->
+    <string name="choose_category">Pilih Kategori 🎯</string>
+    <string name="category_bangun_datar">Bangun Datar</string>
+    <string name="category_bangun_datar_desc">Keliling &amp; luas 📏</string>
+    <string name="category_bangun_ruang">Bangun Ruang</string>
+    <string name="category_bangun_ruang_desc">Luas &amp; volume 📦</string>
+
+    <!-- About -->
+    <string name="about_title">Tentang Aplikasi</string>
+    <string name="developer_name">Cahya Gumelar</string>
+    <string name="developer_nim">NIM: 20230810109</string>
+    <string name="developer_class">Kelas: TINFC-2023-03</string>
+    <string name="developer_prodi">Prodi: Teknik Informatika</string>
+    <string name="developer_email">20230810109@uniku.ac.id</string>
+
+    <!-- Messages -->
+    <string name="error_empty_fields">Semua field harus diisi!</string>
+    <string name="error_username_exists">Username sudah digunakan!</string>
+    <string name="error_login_failed">Username atau password salah!</string>
+    <string name="success_register">Registrasi berhasil! Silakan login.</string>
+    <string name="materi_title">Materi Bangun Ruang</string>
+</resources>

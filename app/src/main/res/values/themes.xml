@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Tema lama, mungkin tidak terpakai lagi. Anda bisa menghapusnya jika tidak ada yang mereferensikannya. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Kustomisasi tema Anda di sini. -->
+        <item name="colorPrimary">@color/blue_500</item>
+        <!-- item lain jika ada -->
+    </style>
+
+    <!-- Tema utama aplikasi. -->
+    <style name="Theme.GeoMathQuiz" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Kustomisasi tema utama Anda di sini. -->
+        <!-- Contoh: <item name="colorPrimary">@color/blue_500</item> -->
+    </style>
+
+</resources>
